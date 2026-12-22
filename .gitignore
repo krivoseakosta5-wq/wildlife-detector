@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtualenv
+venv/
+.venv/
+env/
+
+# Datasets (занадто великі, відтворюються з Roboflow)
+dataset/
+dataset_merged/
+extra_datasets/
+test_photos/
+flagged/
+*.zip
+
+# Ultralytics training outputs (ваги проміжних епох, batch-и)
+runs/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS / тимчасові
+Thumbs.db
+.DS_Store
+*.log
+*.tmp
